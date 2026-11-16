@@ -2,35 +2,39 @@
 
 ## Tentang Saya
 
-Halo, saya Owen! Saya mahasiswa Ilmu Komputer di BINUS University dengan jalur Database Technology. Lewat perkuliahan dan belajar mandiri, saya membangun fondasi yang kuat dalam mengolah data, mulai dari menulis query SQL hingga mengubah tabel mentah menjadi insight yang jelas dan bermanfaat.
+Halo, saya Owen! Saya mahasiswa Computer Science di BINUS University dengan jalur Database Technology. Lewat perkuliahan dan belajar mandiri, saya membangun fondasi yang kuat dalam mengolah data, mulai dari menulis query SQL hingga mengubah tabel mentah menjadi insight yang jelas dan bermanfaat.
 
 Saya antusias di bidang data dan ingin menerapkan kemampuan saya di dunia kerja nyata melalui program magang. Repositori ini adalah tempat saya menampilkan proyek sekaligus mencatat perkembangan saya di topik-topik terkait data.
 
-## Daftar Isi
-
-- [Tentang Saya](https://github.com/Wennskie/data-analytics-portfolio/blob/main/README.md#tentang-saya)
-- [Proyek Portofolio](https://github.com/Wennskie/data-analytics-portfolio/blob/main/README.md#proyek-portofolio)
-  - End-to-End
-    - [Analisis Penjualan Toko Fashion Online (Gayanara)](https://github.com/Wennskie/data-analytics-portfolio#analisis-penjualan-toko-fashion-online-gayanara)
-  - Studi Kasus SQL
-    - [Studi Kasus Analitik Rumah Sakit](https://github.com/Wennskie/data-analytics-portfolio#studi-kasus-analitik-rumah-sakit)
-    - [Studi Kasus Analitik Platform E-Learning](https://github.com/Wennskie/data-analytics-portfolio#studi-kasus-analitik-platform-e-learning)
-    - [Studi Kasus Analitik Marketplace E-Commerce](https://github.com/Wennskie/data-analytics-portfolio#studi-kasus-analitik-marketplace-e-commerce)
-    - [Studi Kasus Analitik Bisnis SaaS](https://github.com/Wennskie/data-analytics-portfolio#studi-kasus-analitik-bisnis-saas)
-  - Studi Kasus Excel
-    - [Studi Kasus Rekap Komisi Sales](https://github.com/Wennskie/data-analytics-portfolio#studi-kasus-rekap-komisi-sales)
-    - [Studi Kasus Payroll dan Slip Gaji](https://github.com/Wennskie/data-analytics-portfolio#studi-kasus-payroll-dan-slip-gaji)
-    - [Studi Kasus Laporan Bulanan per Cabang](https://github.com/Wennskie/data-analytics-portfolio#studi-kasus-laporan-bulanan-per-cabang)
-- [Selanjutnya](https://github.com/Wennskie/data-analytics-portfolio/blob/main/README.md#selanjutnya)
-- [Pendidikan](https://github.com/Wennskie/data-analytics-portfolio/blob/main/README.md#pendidikan)
-- [Sertifikat](https://github.com/Wennskie/data-analytics-portfolio/blob/main/README.md#sertifikat)
-- [Kontak](https://github.com/Wennskie/data-analytics-portfolio/blob/main/README.md#kontak)
-
 ## Proyek Portofolio
 
-Proyek dibagi menjadi tiga: project end-to-end yang saya kerjakan dari data mentah sampai dashboard, serta studi kasus SQL dan Excel dari kursus yang saya pakai untuk melatih penulisan query dan rumus.
+Proyek dibagi menjadi dua: project end-to-end yang saya kerjakan dari data mentah sampai dashboard, dan studi kasus SQL serta Excel dari kursus yang saya pakai untuk melatih penulisan query dan rumus.
 
 ### Project End-to-End
+
+#### Analisis Booking Resort Hotel
+
+Project dengan data booking asli sebuah resort hotel: data mentah saya cek dan bersihkan di Google Sheets dengan setiap keputusan tercatat, lalu saya analisis untuk menjawab empat pertanyaan bisnis tentang pembatalan, dan saya sajikan dalam dashboard Looker Studio beserta rekomendasinya.
+
+![Dashboard Resort Booking](https://raw.githubusercontent.com/Wennskie/portfolio-projects/main/resort-booking-analysis/dashboard/dashboard.png)
+
+| | |
+| --- | --- |
+| **Tujuan** | Mengukur besar dan pola pembatalan, booking yang paling sering batal, perubahan harga per musim, dan potensi pendapatan yang hilang |
+| **Data** | Data asli 40.060 booking sebuah resort hotel di Portugal (Jul 2015 – Agu 2017), dipublikasikan oleh Antonio, Almeida, dan Nunes (2019) |
+| **Tools** | Google Sheets, Looker Studio |
+| **Skill** | Pengecekan kualitas data dengan rumus, log cleaning, `COUNTIFS`, `SUMIFS`, `AVERAGEIFS`, `IFS`, pivot table, calculated field, desain dashboard |
+| **Project** | [Folder project lengkap](https://github.com/Wennskie/portfolio-projects/tree/main/resort-booking-analysis) · [Dashboard interaktif](https://datastudio.google.com/reporting/834503d3-e241-4bd4-88fc-d4a30c9a40d8) |
+
+<details>
+<summary><b>Temuan utama (klik untuk membuka)</b></summary>
+
+- 27,8% booking dibatalkan, dan naik dari 26,8% menjadi 30,8% (Jan–Agu 2016 dibanding Jan–Agu 2017).
+- Makin jauh hari memesan, makin sering batal: dari 6,5% (0–7 hari) sampai 41,6% (lebih dari 180 hari).
+- Harga per malam di bulan Agustus sekitar 4 kali harga Januari.
+- Online TA menyumbang 68,6% dari potensi pendapatan yang hilang, padahal tingkat pembatalan tertinggi ada di Groups.
+
+</details>
 
 #### Analisis Penjualan Toko Fashion Online (Gayanara)
 
@@ -56,24 +60,26 @@ Project end-to-end pertama saya: lima tabel data mentah yang berantakan saya per
 
 </details>
 
-### Studi Kasus SQL
+### Studi Kasus
 
-Proyek di sini adalah latihan studi kasus dari kursus online, dikerjakan dengan dataset dan brief yang sudah disediakan. Setiap soal berawal dari satu pertanyaan bisnis dan berakhir dengan query SQL yang menjawabnya.
+Latihan dari kursus online Ngulik Data, dikerjakan dengan dataset dan brief yang disediakan bersama kasusnya.
 
-#### Studi Kasus Analitik Rumah Sakit
-
-Studi kasus terpandu di mana saya berperan sebagai analis data rumah sakit. Tiga tim mengirimkan brief singkat, lalu saya menjawabnya dengan SQL.
-
-| | |
-| --- | --- |
-| **Tujuan** | Menjawab pertanyaan bisnis nyata dari data rumah sakit, seperti yang dilakukan seorang analis untuk tim yang berbeda |
-| **Data** | Database rumah sakit yang disediakan bersama kasusnya: 30 pasien, 12 dokter, 55 kunjungan, dan 45 diagnosa |
-| **Tools** | SQL |
-| **Skill** | Logika kondisional (`CASE WHEN`), inner dan left join, agregasi, `HAVING`, penanganan NULL (`COALESCE`, `NULLIF`), scoring dan segmentasi |
-| **Kode** | [`hospital-case-study.sql`](https://github.com/Wennskie/portfolio-projects/blob/main/hospital-case-study.sql) |
+| Studi kasus | Tools | Skill utama | Link |
+| --- | --- | --- | --- |
+| Analitik Rumah Sakit | SQL | `CASE WHEN`, inner dan left join, `HAVING`, `COALESCE`, `NULLIF` | [Kode](https://github.com/Wennskie/portfolio-projects/blob/main/hospital-case-study.sql) |
+| Analitik Platform E-Learning | SQL | Multi-table JOIN, anti-join, CTE, `CROSS JOIN` | [Kode](https://github.com/Wennskie/portfolio-projects/blob/main/elearning-case-study.sql) |
+| Analitik Marketplace E-Commerce | SQL | Subquery, correlated subquery, recursive CTE, `EXISTS` | [Kode](https://github.com/Wennskie/portfolio-projects/blob/main/marketplace-case-study.sql) |
+| Analitik Bisnis SaaS | SQL | Window function (`LAG`, `RANK`, `ROW_NUMBER`), running total, moving average | [Kode](https://github.com/Wennskie/portfolio-projects/blob/main/saas-case-study.sql) |
+| Rekap Komisi Sales | Excel | IF bertingkat, `IFS`, `IF` dengan `AND`/`OR` | [Folder](https://github.com/Wennskie/portfolio-projects/tree/main/excel-case-studies/komisi-sales) |
+| Payroll dan Slip Gaji | Excel | `XLOOKUP` exact dan approximate match, lookup antarsheet | [Folder](https://github.com/Wennskie/portfolio-projects/tree/main/excel-case-studies/payroll-lookup) |
+| Laporan Bulanan per Cabang | Excel | `SUMIFS`, `MAXIFS`, sel parameter, cek silang | [Folder](https://github.com/Wennskie/portfolio-projects/tree/main/excel-case-studies/laporan-cabang) |
 
 <details>
-<summary><b>Skema dataset (klik untuk membuka)</b></summary>
+<summary><b>Detail studi kasus SQL: skema dataset dan skenario</b></summary>
+
+#### Rumah Sakit
+
+**Skema dataset**
 
 | Tabel | Baris | Kolom |
 | --- | --- | --- |
@@ -84,10 +90,8 @@ Studi kasus terpandu di mana saya berperan sebagai analis data rumah sakit. Tiga
 
 Dataset-nya tidak disertakan di repositori ini. Skema di atas menunjukkan struktur tabel yang dipakai oleh query.
 
-</details>
 
-<details>
-<summary><b>Tiga skenario (klik untuk membuka)</b></summary>
+**Tiga skenario**
 
 **1. Dashboard Operasional IGD** (brief dari Manajer Operasional)
 - Beban kerja dokter
@@ -104,22 +108,9 @@ Dataset-nya tidak disertakan di repositori ini. Skema di atas menunjukkan strukt
 - Skor keparahan dan daftar tindak lanjut
 - Ringkasan eksekutif per kelompok umur
 
-</details>
+#### Platform E-Learning
 
-#### Studi Kasus Analitik Platform E-Learning
-
-Studi kasus terpandu di mana saya berperan sebagai analis baru di sebuah platform e-learning. Tiga pimpinan mengirimkan brief, lalu saya menjawabnya dengan query SQL yang menggabungkan banyak tabel.
-
-| | |
-| --- | --- |
-| **Tujuan** | Menjawab pertanyaan manajemen platform e-learning, mulai dari laporan pendaftaran, evaluasi instruktur, sampai ringkasan eksekutif |
-| **Data** | Database platform e-learning yang disediakan bersama kasusnya: 10 mahasiswa, 5 instruktur, 4 kategori, 8 kursus, 17 pendaftaran, dan 13 review |
-| **Tools** | SQL |
-| **Skill** | Multi-table JOIN (inner dan left), anti-join, agregasi kondisional, `HAVING`, derived table dan `CROSS JOIN`, CTE, fungsi tanggal (`CAST`, `DATEDIFF`) |
-| **Kode** | [`elearning-case-study.sql`](https://github.com/Wennskie/portfolio-projects/blob/main/elearning-case-study.sql) |
-
-<details>
-<summary><b>Skema dataset (klik untuk membuka)</b></summary>
+**Skema dataset**
 
 | Tabel | Baris | Kolom |
 | --- | --- | --- |
@@ -132,10 +123,8 @@ Studi kasus terpandu di mana saya berperan sebagai analis baru di sebuah platfor
 
 Dataset-nya tidak disertakan di repositori ini. Skema di atas menunjukkan struktur tabel yang dipakai oleh query.
 
-</details>
 
-<details>
-<summary><b>Tiga skenario (klik untuk membuka)</b></summary>
+**Tiga skenario**
 
 **1. Laporan Semester** (brief dari Kepala Akademik)
 - Ringkasan pendaftaran per kursus
@@ -155,22 +144,9 @@ Dataset-nya tidak disertakan di repositori ini. Skema di atas menunjukkan strukt
 - Kursus yang perlu perhatian
 - Executive summary per kategori
 
-</details>
+#### Marketplace E-Commerce
 
-#### Studi Kasus Analitik Marketplace E-Commerce
-
-Studi kasus terpandu di mana saya berperan sebagai data analyst di sebuah marketplace e-commerce. Berbagai tim (CRM, Retention, Finance, Inventory, sampai CEO) mengirimkan permintaan, lalu saya menjawabnya dengan subquery dan CTE.
-
-| | |
-| --- | --- |
-| **Tujuan** | Menjawab pertanyaan dari berbagai tim di marketplace e-commerce, mulai dari analisis pelanggan dan penjual, produk dan kategori, sampai laporan manajemen |
-| **Data** | Database marketplace e-commerce yang disediakan bersama kasusnya, berisi data pelanggan, penjual, produk, kategori, pesanan, detail pesanan, dan review |
-| **Tools** | SQL |
-| **Skill** | Subquery (di `WHERE`, `SELECT`, dan `FROM`), correlated subquery, CTE, recursive CTE, `EXISTS` dan `NOT EXISTS`, `CROSS JOIN`, running total, fungsi tanggal (`CAST`, `INTERVAL`, `strftime`) |
-| **Kode** | [`marketplace-case-study.sql`](https://github.com/Wennskie/portfolio-projects/blob/main/marketplace-case-study.sql) |
-
-<details>
-<summary><b>Kolom yang dipakai (klik untuk membuka)</b></summary>
+**Kolom yang dipakai**
 
 | Tabel | Kolom yang dipakai |
 | --- | --- |
@@ -184,10 +160,8 @@ Studi kasus terpandu di mana saya berperan sebagai data analyst di sebuah market
 
 Dataset-nya tidak disertakan di repositori ini. Tabel di atas menunjukkan struktur yang dipakai oleh query.
 
-</details>
 
-<details>
-<summary><b>Tiga skenario (klik untuk membuka)</b></summary>
+**Tiga skenario**
 
 **1. Analisis Pelanggan dan Penjual**
 - Segmentasi pelanggan berdasarkan spending
@@ -207,22 +181,9 @@ Dataset-nya tidak disertakan di repositori ini. Tabel di atas menunjukkan strukt
 - Cohort pelanggan berdasarkan bulan registrasi
 - Ringkasan eksekutif marketplace
 
-</details>
+#### Bisnis SaaS
 
-#### Studi Kasus Analitik Bisnis SaaS
-
-Studi kasus terpandu di mana saya berperan sebagai data analyst di sebuah perusahaan SaaS. Berbagai pimpinan (CEO, CFO, VP Product, dan lainnya) meminta laporan revenue, churn, dan aktivitas pengguna, lalu saya menjawabnya dengan window function.
-
-| | |
-| --- | --- |
-| **Tujuan** | Menjawab kebutuhan laporan sebuah bisnis SaaS: analisis revenue, deteksi churn, aktivitas dan retensi pengguna, serta laporan manajemen |
-| **Data** | Database SaaSKu (platform manajemen proyek fiktif) yang disediakan bersama kasusnya: 15 pengguna, 21 langganan, 35 pembayaran, 60 aktivitas, dan 20 tiket support |
-| **Tools** | SQL |
-| **Skill** | Window function (`LAG`, `RANK`, `DENSE_RANK`, `ROW_NUMBER`, `FIRST_VALUE`, `LAST_VALUE`), running total, moving average dengan frame clause, `PARTITION BY`, CTE, fungsi tanggal (`SUBSTR`, `DATEDIFF`) |
-| **Kode** | [`saas-case-study.sql`](https://github.com/Wennskie/portfolio-projects/blob/main/saas-case-study.sql) |
-
-<details>
-<summary><b>Skema dataset (klik untuk membuka)</b></summary>
+**Skema dataset**
 
 | Tabel | Baris | Kolom |
 | --- | --- | --- |
@@ -234,10 +195,8 @@ Studi kasus terpandu di mana saya berperan sebagai data analyst di sebuah perusa
 
 Dataset-nya tidak disertakan di repositori ini. Skema di atas menunjukkan struktur tabel yang dipakai oleh query.
 
-</details>
 
-<details>
-<summary><b>Tiga skenario (klik untuk membuka)</b></summary>
+**Tiga skenario**
 
 **1. Analisis Revenue dan Churn**
 - MoM growth dengan trend
@@ -259,58 +218,17 @@ Dataset-nya tidak disertakan di repositori ini. Skema di atas menunjukkan strukt
 
 </details>
 
-### Studi Kasus Excel
+## Skill
 
-#### Studi Kasus Rekap Komisi Sales
-
-Studi kasus terpandu di mana Sales Manager meminta rekap komisi bulanan, lalu HR meminta catatan evaluasi dan ringkasan tim. Semua permintaan dijawab dengan rumus IF dan turunannya.
-
-![Rekap Komisi](https://raw.githubusercontent.com/Wennskie/portfolio-projects/main/excel-case-studies/komisi-sales/screenshots/rekap-komisi.png)
-
-| | |
-| --- | --- |
-| **Tujuan** | Menghitung pencapaian, status, komisi bertingkat, dan bonus kehadiran tim sales, lalu menyusun catatan HR dan ringkasan tim |
-| **Data** | Data sales yang disediakan bersama kasusnya: target, realisasi, kehadiran, dan masa kerja |
-| **Tools** | Microsoft Excel |
-| **Skill** | `IFERROR`, IF bertingkat, `IFS`, `IF` dengan `AND`/`OR`, `IF` dengan `SUM` |
-| **Project** | [Folder lengkap: file Excel, screenshot, dan penjelasan rumus](https://github.com/Wennskie/portfolio-projects/tree/main/excel-case-studies/komisi-sales) |
-
-#### Studi Kasus Payroll dan Slip Gaji
-
-Studi kasus terpandu di mana HR Manager meminta payroll Oktober dilengkapi dari daftar NIK, lalu dibuatkan template slip gaji yang terisi otomatis. Master karyawan dan tabel referensi ditaruh di sheet terpisah, seperti file payroll sungguhan.
-
-![Payroll Oktober](https://raw.githubusercontent.com/Wennskie/portfolio-projects/main/excel-case-studies/payroll-lookup/screenshots/payroll-oktober.png)
-
-| | |
-| --- | --- |
-| **Tujuan** | Melengkapi data karyawan dan menghitung gaji pokok, tunjangan, tunjangan masa kerja, dan bonus KPI dari tabel referensi, lalu membuat slip gaji otomatis |
-| **Data** | Data karyawan dan tabel referensi yang disediakan bersama kasusnya: master karyawan, golongan, tunjangan divisi, dan tier masa kerja serta KPI |
-| **Tools** | Microsoft Excel (Microsoft 365) |
-| **Skill** | `XLOOKUP` exact dan approximate match, lookup berantai, referensi antarsheet, penanganan data tidak ditemukan |
-| **Project** | [Folder lengkap: file Excel, screenshot, dan penjelasan rumus](https://github.com/Wennskie/portfolio-projects/tree/main/excel-case-studies/payroll-lookup) |
-
-#### Studi Kasus Laporan Bulanan per Cabang
-
-Studi kasus terpandu di mana Kepala Area meminta laporan penjualan Maret per cabang untuk rapat area: total penjualan, pertumbuhan, status target, penjualan per channel, dan order terbesar. Formatnya dibuat tetap, sehingga laporan bulan berikutnya cukup dibuat dengan mengganti tanggal di sel parameter.
-
-![Laporan Maret](https://raw.githubusercontent.com/Wennskie/portfolio-projects/main/excel-case-studies/laporan-cabang/screenshots/laporan-maret.png)
-
-| | |
-| --- | --- |
-| **Tujuan** | Menyusun laporan bulanan per cabang yang bisa dipakai ulang setiap bulan hanya dengan mengganti tanggal periode |
-| **Data** | 16 transaksi Februari dan Maret 2026 yang disediakan bersama kasusnya: tanggal, cabang, kategori, channel, dan penjualan |
-| **Tools** | Microsoft Excel |
-| **Skill** | `SUMIFS` dengan banyak kriteria, rentang tanggal dari sel parameter, `MAXIFS`, referensi campuran, cek silang |
-| **Project** | [Folder lengkap: file Excel, screenshot, dan penjelasan rumus](https://github.com/Wennskie/portfolio-projects/tree/main/excel-case-studies/laporan-cabang) |
-
-## Selanjutnya
-
-Portofolio ini masih terus berkembang. Proyek baru beserta kodenya akan saya tambahkan di sini setelah selesai.
+- **SQL:** PostgreSQL, JOIN, subquery, CTE, window function
+- **Spreadsheet:** Excel dan Google Sheets (`COUNTIFS`, `SUMIFS`, `AVERAGEIFS`, `XLOOKUP`, `IF`/`IFS`, pivot table)
+- **Dashboard:** Power BI (measure DAX), Looker Studio
+- **Lainnya:** GitHub, Python (perkuliahan)
 
 ## Pendidikan
 
 **BINUS University**, Jakarta
-S1 Ilmu Komputer, Database Technology
+S1 Computer Science, Database Technology
 *2024 - Sekarang*
 
 ## Sertifikat
