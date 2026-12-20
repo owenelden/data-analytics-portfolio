@@ -4,7 +4,7 @@
 
 Halo, saya Owen! Saya mahasiswa Computer Science di BINUS University dengan jalur Database Technology. Lewat perkuliahan dan belajar mandiri, saya membangun fondasi yang kuat dalam mengolah data, mulai dari menulis query SQL hingga mengubah tabel mentah menjadi insight yang jelas dan bermanfaat.
 
-Saya antusias di bidang data dan ingin menerapkan kemampuan saya di dunia kerja nyata melalui program magang. Repositori ini adalah tempat saya menampilkan proyek sekaligus mencatat perkembangan saya di topik-topik terkait data.
+Mulai Februari 2027 saya akan magang sebagai Data Analyst Intern di Blibli. Repositori ini adalah tempat saya menampilkan proyek sekaligus mencatat perkembangan saya di topik-topik terkait data.
 
 ## Proyek Portofolio
 
@@ -16,7 +16,7 @@ Proyek dibagi menjadi dua: project end-to-end yang saya kerjakan dari data menta
 
 Project dengan data booking asli sebuah resort hotel: data mentah saya cek dan bersihkan di Google Sheets dengan setiap keputusan tercatat, lalu saya analisis untuk menjawab empat pertanyaan bisnis tentang pembatalan, dan saya sajikan dalam dashboard Looker Studio beserta rekomendasinya.
 
-![Dashboard Resort Booking](https://raw.githubusercontent.com/Wennskie/portfolio-projects/main/resort-booking-analysis/dashboard/dashboard.png)
+![Dashboard Resort Booking](https://raw.githubusercontent.com/owenelden/portfolio-projects/main/resort-booking-analysis/dashboard/dashboard.png)
 
 | | |
 | --- | --- |
@@ -24,7 +24,7 @@ Project dengan data booking asli sebuah resort hotel: data mentah saya cek dan b
 | **Data** | Data asli 40.060 booking sebuah resort hotel di Portugal (Jul 2015 – Agu 2017), dipublikasikan oleh Antonio, Almeida, dan Nunes (2019) |
 | **Tools** | Google Sheets, Looker Studio |
 | **Skill** | Pengecekan kualitas data dengan rumus, log cleaning, `COUNTIFS`, `SUMIFS`, `AVERAGEIFS`, `IFS`, pivot table, calculated field, desain dashboard |
-| **Project** | [Folder project lengkap](https://github.com/Wennskie/portfolio-projects/tree/main/resort-booking-analysis) · [Dashboard interaktif](https://datastudio.google.com/reporting/834503d3-e241-4bd4-88fc-d4a30c9a40d8) |
+| **Project** | [Folder project lengkap](https://github.com/owenelden/portfolio-projects/tree/main/resort-booking-analysis) · [Dashboard interaktif](https://datastudio.google.com/reporting/834503d3-e241-4bd4-88fc-d4a30c9a40d8) |
 
 <details>
 <summary><b>Temuan utama (klik untuk membuka)</b></summary>
@@ -40,7 +40,7 @@ Project dengan data booking asli sebuah resort hotel: data mentah saya cek dan b
 
 Project end-to-end pertama saya: lima tabel data mentah yang berantakan saya periksa dan bersihkan dengan SQL, lalu saya analisis untuk menjawab empat pertanyaan bisnis, dan saya sajikan dalam dashboard Power BI satu halaman beserta rekomendasinya.
 
-![Dashboard Gayanara](https://raw.githubusercontent.com/Wennskie/portfolio-projects/main/gayanara-sales-analysis/dashboard/dashboard.png)
+![Dashboard Gayanara](https://raw.githubusercontent.com/owenelden/portfolio-projects/main/gayanara-sales-analysis/dashboard/dashboard.png)
 
 | | |
 | --- | --- |
@@ -48,7 +48,7 @@ Project end-to-end pertama saya: lima tabel data mentah yang berantakan saya per
 | **Data** | Dataset simulasi (perusahaan fiktif) dari Ngulik Data: 3.000 pesanan, 4.986 item, 300 produk, 800 pelanggan, dan 1.500 review (Jan 2022 – Feb 2025) |
 | **Tools** | PostgreSQL, Power BI, Excel |
 | **Skill** | Audit dan pembersihan data, cek konsistensi antartabel, primary dan foreign key, CTE, window function, agregasi, measure DAX, desain dashboard |
-| **Project** | [Folder project lengkap](https://github.com/Wennskie/portfolio-projects/tree/main/gayanara-sales-analysis) |
+| **Project** | [Folder project lengkap](https://github.com/owenelden/portfolio-projects/tree/main/gayanara-sales-analysis) |
 
 <details>
 <summary><b>Temuan utama (klik untuk membuka)</b></summary>
@@ -66,13 +66,13 @@ Latihan dari kursus online Ngulik Data, dikerjakan dengan dataset dan brief yang
 
 | Studi kasus | Tools | Skill utama | Link |
 | --- | --- | --- | --- |
-| Analitik Rumah Sakit | SQL | `CASE WHEN`, inner dan left join, `HAVING`, `COALESCE`, `NULLIF` | [Kode](https://github.com/Wennskie/portfolio-projects/blob/main/hospital-case-study.sql) |
-| Analitik Platform E-Learning | SQL | Multi-table JOIN, anti-join, CTE, `CROSS JOIN` | [Kode](https://github.com/Wennskie/portfolio-projects/blob/main/elearning-case-study.sql) |
-| Analitik Marketplace E-Commerce | SQL | Subquery, correlated subquery, recursive CTE, `EXISTS` | [Kode](https://github.com/Wennskie/portfolio-projects/blob/main/marketplace-case-study.sql) |
-| Analitik Bisnis SaaS | SQL | Window function (`LAG`, `RANK`, `ROW_NUMBER`), running total, moving average | [Kode](https://github.com/Wennskie/portfolio-projects/blob/main/saas-case-study.sql) |
-| Rekap Komisi Sales | Excel | IF bertingkat, `IFS`, `IF` dengan `AND`/`OR` | [Folder](https://github.com/Wennskie/portfolio-projects/tree/main/excel-case-studies/komisi-sales) |
-| Payroll dan Slip Gaji | Excel | `XLOOKUP` exact dan approximate match, lookup antarsheet | [Folder](https://github.com/Wennskie/portfolio-projects/tree/main/excel-case-studies/payroll-lookup) |
-| Laporan Bulanan per Cabang | Excel | `SUMIFS`, `MAXIFS`, sel parameter, cek silang | [Folder](https://github.com/Wennskie/portfolio-projects/tree/main/excel-case-studies/laporan-cabang) |
+| Analitik Rumah Sakit | SQL | `CASE WHEN`, inner dan left join, `HAVING`, `COALESCE`, `NULLIF` | [Kode](https://github.com/owenelden/portfolio-projects/blob/main/hospital-case-study.sql) |
+| Analitik Platform E-Learning | SQL | Multi-table JOIN, anti-join, CTE, `CROSS JOIN` | [Kode](https://github.com/owenelden/portfolio-projects/blob/main/elearning-case-study.sql) |
+| Analitik Marketplace E-Commerce | SQL | Subquery, correlated subquery, recursive CTE, `EXISTS` | [Kode](https://github.com/owenelden/portfolio-projects/blob/main/marketplace-case-study.sql) |
+| Analitik Bisnis SaaS | SQL | Window function (`LAG`, `RANK`, `ROW_NUMBER`), running total, moving average | [Kode](https://github.com/owenelden/portfolio-projects/blob/main/saas-case-study.sql) |
+| Rekap Komisi Sales | Excel | IF bertingkat, `IFS`, `IF` dengan `AND`/`OR` | [Folder](https://github.com/owenelden/portfolio-projects/tree/main/excel-case-studies/komisi-sales) |
+| Payroll dan Slip Gaji | Excel | `XLOOKUP` exact dan approximate match, lookup antarsheet | [Folder](https://github.com/owenelden/portfolio-projects/tree/main/excel-case-studies/payroll-lookup) |
+| Laporan Bulanan per Cabang | Excel | `SUMIFS`, `MAXIFS`, sel parameter, cek silang | [Folder](https://github.com/owenelden/portfolio-projects/tree/main/excel-case-studies/laporan-cabang) |
 
 <details>
 <summary><b>Detail studi kasus SQL: skema dataset dan skenario</b></summary>
@@ -233,12 +233,13 @@ S1 Computer Science, Database Technology
 
 ## Sertifikat
 
+- [SQL (Basic) Skill Certification](https://www.hackerrank.com/certificates/d84ef677cb83) - HackerRank *(Nov 2026)*
 - SQL Track (5 kursus: SQL 101, Logika Kondisional, JOIN, Subquery & CTE, Window Function) - Ngulik Data *(Okt 2026)*
 - Excel Track (4 kursus: Excel 101, Rumus IF, Lookup: VLOOKUP, XLOOKUP & INDEX MATCH, Rekap Data: SUMIFS & COUNTIFS) - Ngulik Data *(Okt-Nov 2026)*
 - [Relational Database V8](https://www.freecodecamp.org/certification/owen602/relational-database-v8) - freeCodeCamp *(Sep 2026)*
 
 ## Kontak
 
-- GitHub: [@Wennskie](https://github.com/Wennskie)
+- GitHub: [@owenelden](https://github.com/owenelden)
 - LinkedIn: [@owenelden](https://www.linkedin.com/in/owen-elden)
 - Email: owenelden06@gmail.com
